@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quynh Food</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Header -->
+<header class="site-header">
+  <div class="top-header">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="image/logo2.jpg" alt="Logo quán" />
+    </div>
+
+    <!-- Search box -->
+    <div class="search-bar">
+      <input type="text" placeholder="Tìm kiếm..." />
+      <button><i class="fa-solid fa-search"></i></button>
+    </div>
+
+    <!-- Actions -->
+    <div class="header-actions">
+      <a href="#"><i class="fa-solid fa-location-dot"></i> Cửa hàng</a>
+      <a href="#"><i class="fa-solid fa-user"></i> Đăng nhập</a>
+      <a href="#"><i class="fa-solid fa-cart-shopping"></i> Giỏ hàng</a>
+    </div>
+  </div>
+
+  <!-- Menu dưới -->
+  <nav class="main-nav">
+    <a href="#">TRANG CHỦ</a>
+    <a href="#menu">SẢN PHẨM</a>
+    <a href="#">ĐỒ ĂN VẶT</a>
+    <a href="#">ĐỒ ĂN ĐÊM</a>
+    <a href="#">ĐỒ UỐNG</a>
+    <a href="#news">TIN TỨC</a>
+    <a href="#contact">LIÊN HỆ</a>
+  </nav>
+</header>
+
+
+  <!-- Banner / Slide -->
+  <section class="banner-section">
+    <div class="banner-slider">
+      <img src="image/banner2.jpg" alt="Banner 1" class="active" />
+    </div>
+  </section>
+
+  <div class="main-container">
+    <!-- Sidebar / Danh mục + sản phẩm bán chạy -->
+    <aside class="sidebar">
+      <div class="sidebar-section categories-box">
+        <h3>DANH MỤC SẢN PHẨM</h3>
+        <ul>
+          <li><i class="fa-solid fa-cookie"></i> Đồ ăn vặt</li>
+          <li><i class="fa-solid fa-moon"></i> Đồ ăn đêm</li>
+          <li><i class="fa-solid fa-mug-hot"></i> Đồ uống</li>
+        </ul>
+      </div>
+      <div class="sidebar-section bestseller-box">
+        <h3>SẢN PHẨM BÁN CHẠY</h3>
+        <div class="bestseller-list">
+          <div class="b-item">
+            <img src="image/an-vat-11.jpg" alt="Bán chạy 1" />
+            <div class="b-info">
+              <p>Bánh Tiramisu</p>
+              <span class="b-price">21,000 đ</span>
+            </div>
+          </div>
+          <div class="b-item">
+            <img src="image/an-vat-10.jpg" alt="Bán chạy 2" />
+            <div class="b-info">
+              <p>Trà Dâu Tây Nhiệt Đới</p>
+              <span class="b-price">17,000 đ</span>
+            </div>
+          </div>
+          <div class="b-item">
+            <img src="image/an-vat-5.jpg" alt="Bán chạy 3" />
+            <div class="b-info">
+              <p>Sữa Chua Thạch Trân Châu</p>
+              <span class="b-price">25,000 đ</span>
+            </div>
+          </div>
+          <div class="b-item">
+            <img src="image/kfc.jpg" alt="Bán chạy 4" />
+            <div class="b-info">
+              <p>Gà rán KFC</p>
+              <span class="b-price">67,000 đ</span>
+            </div>
+          </div>
+          <div class="b-item">
+            <img src="image/an-vat-4.jpg" alt="Bán chạy 5" />
+            <div class="b-info">
+              <p>Khoai tây chiên</p>
+              <span class="b-price">23,000 đ</span>
+            </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Nội dung chính: sản phẩm, tin tức, testimonial -->
+    <main class="content">
+      <!-- Đồ ăn vặt -->
+      <section id="menu" class="section-products">
+        <h2>ĐỒ ĂN VẶT</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <span class="discount-badge">-8%</span>
+            <img src="image/an-vat-4.jpg" alt="Khoai tây chiên" />
+            <div class="product-info">
+              <p class="prod-name">Khoai tây chiên</p>
+              <p class="prod-prices"><span class="old">25,000 đ</span> <span class="new">23,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <span class="discount-badge">-30%</span>
+            <img src="image/kfc.jpg" alt="Gà rán KFC" />
+            <div class="product-info">
+              <p class="prod-name">Gà rán KFC</p>
+              <p class="prod-prices"><span class="old">85,000 đ</span> <span class="new">67,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <span class="discount-badge">-20%</span>
+            <img src="image/an-vat-2.jpg" alt="Mì trộn xúc xích" />
+            <div class="product-info">
+              <p class="prod-name">Mì trộn xúc xích</p>
+              <p class="prod-prices"><span class="old">40,000 đ</span> <span class="new">32,000 đ</span></p>
+            </div>
+          </div>
+        <div class="product-card">
+            <span class="discount-badge">-15%</span>
+            <img src="image/an-vat-12.jpg" alt="Bánh tráng trộn" />
+            <div class="product-info">
+              <p class="prod-name">Bánh Tacos</p>
+              <p class="prod-prices"><span class="old">20,000 đ</span> <span class="new">17,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <span class="discount-badge">-10%</span>
+            <img src="image/an-vat-13.png" alt="Bánh tráng trộn" />
+            <div class="product-info">
+              <p class="prod-name">Bánh tráng trộn</p>
+              <p class="prod-prices"><span class="old">30,000 đ</span> <span class="new">27,000 đ</span></p>
+            </div>
+        </div>
+          <div class="product-card">
+            <span class="discount-badge">-12%</span>
+            <img src="image/an-vat-14.png" alt="Lạp xưởng nướng đá" />
+            <div class="product-info">
+              <p class="prod-name">Lạp xưởng nướng đá</p>
+              <p class="prod-prices"><span class="old">30,000 đ</span> <span class="new">26,500 đ</span></p>
+            </div>
+          </div>
+      </section>
+
+      <!-- Đồ ăn đêm -->
+      <section class="section-products">
+        <h2>ĐỒ ĂN ĐÊM</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <img src="image/hotdog.jpg" alt="Hotdog" />
+            <div class="product-info">
+              <p class="prod-name">Hotdog</p>
+              <p class="prod-prices"><span class="new">22,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/hamburger.jpg" alt="Hamburger" />
+            <div class="product-info">
+              <p class="prod-name">Hamburger</p>
+              <p class="prod-prices"><span class="new">35,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/an-vat-3.jpg" alt="Nem chua rán" />
+            <div class="product-info">
+              <p class="prod-name">Nem chua rán</p>
+              <p class="prod-prices"><span class="new">30,000 đ</span></p>
+          </div>
+        </div>
+        <div class="product-card">
+            <img src="image/an-dem-1.jpg" alt="Mì ý sốt bò bằm" />
+            <div class="product-info">
+              <p class="prod-name">Mì ý sốt bò bằm</p>
+              <p class="prod-prices"><span class="new">40,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/an-dem-2.jpg" alt="Bánh mì kẹp thịt" />
+            <div class="product-info">
+              <p class="prod-name">Bánh mì kẹp thịt</p>
+              <p class="prod-prices"><span class="new">20,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/an-dem-3.jpg" alt="Bánh bao" />
+            <div class="product-info">
+              <p class="prod-name">Bánh bao</p>
+              <p class="prod-prices"><span class="new">10,000 đ</span></p>
+            </div>
+      </section>
+
+      <!-- Đồ uống -->
+      <section class="section-products">
+        <h2>ĐỒ UỐNG</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <img src="image/do-uong-1.jpg" alt="Trà sữa matcha" />
+            <div class="product-info">
+              <p class="prod-name">Trà sữa matcha</p>
+              <p class="prod-prices"><span class="new">25,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/do-uong-2.jpg" alt="Nước ép cà rốt" />
+            <div class="product-info">
+              <p class="prod-name">Nước ép cà rốt</p>
+              <p class="prod-prices"><span class="new">20,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/do-uong-3.jpg" alt="Trà hoa quả nhiệt đới" />
+            <div class="product-info">
+              <p class="prod-name">Trà hoa quả nhiệt đới</p>
+              <p class="prod-prices"><span class="new">18,000 đ</span></p>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="image/do-uong-4.jpg" alt="Trà sữa kem trứng nướng" />
+            <div class="product-info">
+              <p class="prod-name">Trà sữa kem trứng nướng</p>
+              <p class="prod-prices"><span class="new">32,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/do-uong-5.jpg" alt="Trà tắc xí muội" />
+            <div class="product-info">
+              <p class="prod-name">Trà tắc xí muội</p>
+              <p class="prod-prices"><span class="new">16,000 đ</span></p>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="image/do-uong-6.jpg" alt="Cafe muối" />
+            <div class="product-info">
+              <p class="prod-name">Cafe muối</p>
+              <p class="prod-prices"><span class="new">20,000 đ</span></p>
+            </div>
+      </section>
+      <!-- Ý KIẾN KHÁCH HÀNG -->
+<section class="ykien">
+  <h3>Ý KIẾN KHÁCH HÀNG</h3>
+  <div class="ykien-container">
+    <div class="ykien-box">
+      <p>"Món ăn ngon, giá hợp lý, giao hàng nhanh!"</p>
+      <small>— Minh Anh</small>
+    </div>
+    <div class="ykien-box">
+      <p>"Mình thích nhất trà sữa, uống hoài không chán."</p>
+      <small>— Thu Trang</small>
+    </div>
+  </div>
+</section>
+
+<!-- TIN TỨC & KHUYẾN MÃI -->
+<section class="khuyenmai">
+  <h3>TIN TỨC & KHUYẾN MÃI</h3>
+  <div class="km-container">
+    <div class="km-box">
+      <img src="image/km1.png" alt="Giảm giá 50%">
+      <h4>Khai trương giảm 50%</h4>
+      <p>Giảm 50% cho đơn hàng đầu tiên (áp dụng món chọn sẵn).</p>
+      <a href="#">Xem chi tiết</a>
+    </div>
+    <div class="km-box">
+      <img src="image/km2.jpg" alt="Combo gà rán">
+      <h4>Combo gà rán siêu rẻ</h4>
+      <p>Mua combo gà rán tặng nước ép (áp dụng online).</p>
+      <a href="#">Mua ngay</a>
+    </div>
+    <div class="km-box">
+      <img src="image/km3.png" alt="Free ship">
+      <h4>Freeship nội thành</h4>
+      <p>Miễn phí giao hàng cho đơn trên 200.000đ trong nội thành.</p>
+      <a href="#">Xem điều kiện</a>
+    </div>
+  </div>
+</section>
+
+    </main>
+  </div>
+  <footer class="footer">
+  <div class="container-footer">
+    <!-- Cột 1 -->
+    <div class="footer-col">
+      <img src="image/logo3.png" alt="Quynh Food Logo" class="footer-logo">
+      <p>Quỳnh Food chuyên cung cấp đồ ăn vặt và nước uống, đảm bảo chất lượng, 
+         giao hàng nhanh chóng và uy tín.</p>
+    </div>
+
+    <!-- Cột 2 -->
+    <div class="footer-col">
+      <h3>Liên hệ</h3>
+      <ul>
+        <li><strong>Quỳnh Food</strong></li>
+        <li><i class="fa-solid fa-location-dot"></i> 182 Lê Duẩn, Bến Thủy, Vinh, Nghệ An</li>
+        <li><i class="fa-solid fa-phone"></i> 0325.315.645</li>
+        <li><i class="fa-solid fa-envelope"></i> quynhfood@gmail.com</li>
+      </ul>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- Cột 3 -->
+    <div class="footer-col">
+      <h3>Về chúng tôi</h3>
+      <ul>
+        <li><a href="#">Lịch sử hình thành</a></li>
+        <li><a href="#">Tầm nhìn - Sứ mệnh</a></li>
+        <li><a href="#">Sơ đồ tổ chức</a></li>
+        <li><a href="#">Câu chuyện thương hiệu</a></li>
+        <li><a href="#">Các giải thưởng</a></li>
+        <li><a href="#">Cơ hội nghề nghiệp</a></li>
+      </ul>
+    </div>
+
+    <!-- Cột 4 -->
+    <div class="footer-col">
+      <h3>Chính Sách</h3>
+      <ul>
+        <li><a href="#">Hướng dẫn mua hàng</a></li>
+        <li><a href="#">Quy định và hình thức thanh toán</a></li>
+        <li><a href="#">Chính sách giao hàng</a></li>
+        <li><a href="#">Chính sách đổi trả</a></li>
+        <li><a href="#">Chính sách bảo mật thông tin</a></li>
+        <li><a href="#">Giao hàng siêu tốc</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright 2025 © Quỳnh Food | Thiết kế bởi bạn 🧡</p>
+  </div>
+</footer>
+</body>
+</html>
